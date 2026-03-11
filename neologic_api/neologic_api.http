@@ -1,0 +1,11 @@
+@neologic_api_HostAddress = http://localhost:5031
+
+GET {{neologic_api_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{neologic_api_HostAddress}}/todos/1
+Accept: application/json
+
+###
